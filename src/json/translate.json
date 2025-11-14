@@ -1,0 +1,116 @@
+{
+    "menu": {
+        "home": {
+            "en": "Home",
+            "ar": "الرئيسية"
+        },
+        "about": {
+            "en": "About",
+            "ar": "من نحن"
+        },
+        "services": {
+            "en": "Services",
+            "ar": "الخدمات"
+        },
+        "partners": {
+            "en": "Partners",
+            "ar": "الشركاء"
+        },
+        "commercial_vehicle": {
+            "en": "Commercial Vehicle",
+            "ar": "المركبات التجارية"
+        },
+        "gallery": {
+            "en": "Gallery",
+            "ar": "المعرض"
+        },
+        "contact": {
+            "en": "Contact",
+            "ar": "اتصل بنا"
+        },
+        "what_we_offer": {
+            "en": "What We Offer",
+            "ar": "ما نقدمه"
+        },
+        "eco_system_pie": {
+            "en": "Eco System Pie",
+            "ar": "نظام بيئي متكامل"
+        },
+        "decarbonization_roadmap": {
+            "en": "Decarbonization Roadmap",
+            "ar": "خارطة طريق لإزالة الكربون"
+        },
+        "time_line": {
+            "en": "Time Line",
+            "ar": "الجدول الزمني"
+        },
+        "airport_centers": {
+            "en": "Airport Centers",
+            "ar": "مراكز المطارات"
+        },
+        "privacy_policy": {
+            "en": "Privacy - Policy",
+            "ar": "سياسة الخصوصية"
+        },
+        "ft_1": {
+            "en": "Our Services",
+            "ar": "خدماتنا"
+        },
+        "ft_2": {
+            "en": "Site Links",
+            "ar": "روابط الموقع"
+        },
+        "ft_3": {
+            "en": "Contact Us",
+            "ar": "اتصل بنا"
+        }
+    },
+    "contact_info": {
+        "address": {
+            "en": "Address",
+            "ar": "العنوان"
+        },
+        "call_us": {
+            "en": "Call Us",
+            "ar": "اتصل بنا"
+        },
+        "email": {
+            "en": "Email",
+            "ar": "البريد الإلكتروني"
+        },
+        "info": {
+            "en": "Info",
+            "ar": "معلومات"
+        },
+        "get_in_touch": {
+            "en": "Get in Touch",
+            "ar": "ابق على تواصل"
+        }
+    },
+    "btn": {
+        "visit_hydromin": {
+            "en": "Visit Hydromin",
+            "ar": "قم بزيارة هيدرومين"
+        },
+        "submit_now": {
+            "en": "Submit Now",
+            "ar": "قدم الآن"
+        },
+        "submit": {
+            "en": "Submit",
+            "ar": "إرسال"
+        },
+        "find_out_how": {
+            "en": "Find Out How",
+            "ar": "اكتشف كيف"
+        },
+        "read_more": {
+            "en": "Read More",
+            "ar": "اقرأ المزيد"
+        },
+        "explore_more": {
+            "en": "Explore More",
+            "ar": "استكشف المزيد"
+        }
+    }
+}
